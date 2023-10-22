@@ -29,4 +29,4 @@ After touching, Cossette Block Controller sets active color to picked one (in se
 # Entities
 
 ### Freeze Refill
-Like refill but it doesn't refill dash or stamina, just freezes game.
+Like refill but it doesn't refill dash or stamina, just gives freeze frames (you can change freeze time in freeze refill's settings)
