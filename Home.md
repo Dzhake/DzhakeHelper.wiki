@@ -14,6 +14,10 @@ When player dashes after collecting Cossette Refill, Cossette Block Controller c
 ### Cossette Touch Switch
 When all touch switches from same group are activated, Cossette Block Controller cycles actuve color.
 
+### Cossette Zip Mover
+
+Combination of Cossette Block and Zip Mover
+
 ## Triggers
 
 ### Cycle Cossette Blocks Trigger
