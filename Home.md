@@ -1,30 +1,30 @@
-# Cossette
+# Sequence
 
 ## Entities
 
-### Cossette Block Controller (AKA Cossette Block Manager)
+### Sequence Block Controller (AKA Sequence Block Manager)
 Must be placed in each room with any cossette stuff. Has some options (read tooltips :D)
 
-### Cossette Block
-Like cassette block, but which color in now active is changed by Cossette Block Controller.
+### Sequence Block
+Like cassette block, but which color in now active is changed by Sequence Block Controller.
 
-### Cossette Refill
-When player dashes after collecting Cossette Refill, Cossette Block Controller cycles active color.
+### Sequence Refill
+When player dashes after collecting Sequence Refill, Sequence Block Controller cycles active color.
 
-### Cossette Touch Switch
-When all touch switches from same group are activated, Cossette Block Controller cycles actuve color.
+### Sequence Touch Switch
+When all touch switches from same group are activated, Sequence Block Controller cycles active color.
 
-### Cossette Zip Mover
+### Sequence Zip Mover
 
-Combination of Cossette Block and Zip Mover
+Combination of Sequence Block and Zip Mover
 
 ## Triggers
 
-### Cycle Cossette Blocks Trigger
-After touching, Cossette Block Controller cycles active color.
+### Cycle Sequence Blocks Trigger
+After touching, Sequence Block Controller cycles active color.
 
-### Set Cossette Block Trigger
-After touching, Cossette Block Controller sets active color to picked one (in settings).
+### Set Sequence Block Trigger
+After touching, Sequence Block Controller sets active color to picked one (in settings).
 
 # Entities
 
