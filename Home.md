@@ -30,3 +30,20 @@ After touching, Sequence Block Controller sets active color to picked one (in se
 
 ### Freeze Refill
 Like refill but it doesn't refill dash or stamina, just gives freeze frames (you can change freeze time in freeze refill's settings)
+
+### Custom Decal
+Like decal. But custom. Path is relative to `Graphics/Atlases/Gameplay/`
+
+# Lua
+
+## How to use
+
+`local dzhake = require("#Celeste.Mod.DzhakeHelper.Utils").Lua`
+
+## What it can do
+
+`GetPrivateMember(object obj, string name)` - Get member of object. Member if cool word for "thing". Like, `Player` has private member "Dashes". You can't get it with `player.Dashes`, but you can with `dzhake.GetPrivateMember(player,"Dashes")`
+
+`SetPrivateMember(object obj, string name, object newValue)` - Read above. Kinda same, but sets value instead.
+
+`CallMethod(object obj, string name, LuaTable args)` - Read above. Method is cool word for "function". Like, you can't call `player.StartDash()` but you can do `dzhake.CallMethod(player,"StartDash")`. Just don't add `args` if method doesn't need them. Args should look like `{"first arg",2}`
