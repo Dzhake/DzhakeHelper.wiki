@@ -33,6 +33,8 @@ Like refill but it doesn't refill dash or stamina, just gives freeze frames (you
 
 ### Custom Decal
 Like decal. But custom. Path is relative to `Graphics/Atlases/Gameplay/`
+Useful with lua because every member is public (wait i made thing which passes this ldfjalfssad)
+use `.UpdateSprite()` to, well, update sprite
 
 # Lua
 
