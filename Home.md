@@ -36,6 +36,10 @@ Like decal. But custom. Path is relative to `Graphics/Atlases/Gameplay/`
 Useful with lua because every member is public (wait i made thing which passes this ldfjalfssad)
 use `.UpdateSprite()` to, well, update sprite
 
+### Void Lift
+Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
+When player dashes horizontally, and touches void lift, player loses X speed, and player's Y speed sets to New Speed (option)
+
 # Lua
 
 ## How to use
@@ -49,3 +53,10 @@ use `.UpdateSprite()` to, well, update sprite
 `SetPrivateMember(object obj, string name, object newValue)` - Read above. Kinda same, but sets value instead.
 
 `CallMethod(object obj, string name, LuaTable args)` - Read above. Method is cool word for "function". Like, you can't call `player.StartDash()` but you can do `dzhake.CallMethod(player,"StartDash")`. Just don't add `args` if method doesn't need them. Args should look like `{"first arg",2}`
+
+
+`StoreVariable(object obj, string name)` - Store variable in `Session`. This means that it'll be resetted if chapter restarts, but will not if player Save&Quits
+
+`GetStoredVariable(string name)` - Store above, and get.
+
+`RemoveStoredVariable(string name)` Remove variable. To save space ig? Not sure lol.
