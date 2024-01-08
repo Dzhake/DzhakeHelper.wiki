@@ -36,6 +36,9 @@ Like decal. But custom. Path is relative to `Graphics/Atlases/Gameplay/`
 Useful with lua because every member is public (wait i made thing which passes this ldfjalfssad)
 use `.UpdateSprite()` to, well, update sprite
 
+### Custom Hi-Res Decal
+Same as above but hi-res lol
+
 ### Void Lift
 Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
 When player dashes horizontally, and touches void lift, player loses X speed, and player's Y speed sets to New Speed (option)
