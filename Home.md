@@ -66,4 +66,5 @@ When player dashes horizontally, and touches void lift, player loses X speed, an
 
 
 `FindEntity(string type)` - Find entity. Type examples: Celeste.CrushBlock ( for kevin) Celeste.Mod.DzhakeHelper.Entities.SequenceRefill
+
 `List<Entity> FindEntities(string type)` - Same as above but returns many entities. Keep in mind, that this returns `List`, so you probably want to use `ListToLuaTable(IList list)` from same library (ex. `dzhake.ListToLuaTable(dzhake.FindEntities("Celeste.Refill"))
