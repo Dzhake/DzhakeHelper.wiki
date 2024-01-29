@@ -65,6 +65,4 @@ When player dashes horizontally, and touches void lift, player loses X speed, an
 `RemoveStoredVariable(string name)` - Remove variable. To save space ig? Not sure lol.
 
 
-`FindEntity(string type)` - Find entity. Type examples: Celeste.CrushBlock ( for kevin) Celeste.Mod.DzhakeHelper.Entities.SequenceRefill
-
-`List<Entity> FindEntities(string type)` - Same as above but returns many entities. Keep in mind, that this returns `List`, so you probably want to use `ListToLuaTable(IList list)` from same library (ex. `dzhake.ListToLuaTable(dzhake.FindEntities("Celeste.Refill"))
+Looks like helpers already got FindEntity,-ies,-Closest-, etc. so i'm gonna remove those
