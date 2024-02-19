@@ -43,6 +43,12 @@ Same as above but hi-res lol
 Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
 When player dashes horizontally, and touches void lift, player loses X speed, and player's Y speed sets to New Speed (option)
 
+# Triggers
+
+### Timed Kill Trigger
+
+Kills player after some time (customizable) while player is in trigger.
+
 # Lua
 
 ## How to use
