@@ -14,9 +14,9 @@ When player dashes after collecting Sequence Refill, Sequence Block Controller c
 ### Sequence Touch Switch
 When all touch switches from same group are activated, Sequence Block Controller cycles active color.
 
-### Sequence Zip Mover
+### Sequence XXXXXX
+Usually means some entity which activates/deactivates with sequence blocks.
 
-Combination of Sequence Block and Zip Mover
 
 ## Triggers
 
