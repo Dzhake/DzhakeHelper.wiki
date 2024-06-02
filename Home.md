@@ -1,3 +1,6 @@
+# General
+All entities which have "flag" options should be able to parse flag with "," to separate flags and "!" to invert flag after it. If that doesn't work, please report me.
+
 # Sequence
 
 ## Entities
