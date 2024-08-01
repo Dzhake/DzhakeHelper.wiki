@@ -37,9 +37,7 @@ After touching, Sequence Block Controller sets active color to picked one (in se
 Like refill but it doesn't refill dash or stamina, just gives freeze frames (you can change freeze time in freeze refill's settings)
 
 ### Custom Decal
-Like decal. But custom. Path is relative to `Graphics/Atlases/Gameplay/`
-Useful with lua because every member is public (wait i made thing which passes this ldfjalfssad)
-use `.UpdateSprite()` to, well, update sprite
+Like decal. But custom.
 
 ### Custom Hi-Res Decal
 Same as above but hi-res lol
