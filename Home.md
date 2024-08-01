@@ -74,11 +74,3 @@ Kills player after some time (customizable) while player is in trigger.
 `RemoveStoredVariable(string name)` - Remove variable. To save space ig? Not sure lol.
 
 
-# Technical info (for lua and c#)
-
-## ctors
-`CustomHiResDecal(Vector2 position, Vector2 offset, string imagePath, int depth, Vector2 scale, float rotation,  Color color, SpriteBank pathStart) : base(position + offset)`
-
-
-`CustomDecal(Vector2 position,Vector2 offset, string imagePath, int depth, Color color, Vector2 scale, float rotation, bool animated, string flag, bool updateSpriteOnlyIfFlag, bool inversedFlag, string animationName, float delay) : base(position + offset)`
-
