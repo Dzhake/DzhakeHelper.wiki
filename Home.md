@@ -5,6 +5,9 @@ All entities which have some "color" options should support alpha, and there sho
 
 # Sequence
 
+Each time current sequence color changes it sets flag `DzhakeHelper_Sequence_N` where `N` is current colors starting from 0
+You can set that flag yourself, to set current sequence colors (may not work correctly, please report any issues with this)
+
 ## Entities
 
 ### Sequence Block Controller (AKA Sequence Block Manager)
