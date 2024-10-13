@@ -46,6 +46,9 @@ Same as above but hi-res lol
 Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
 When player dashes horizontally, and touches void lift, player loses X speed, and player's Y speed sets to New Speed (option)
 
+### Elephant Walk Trigger
+Makes Madeline walk like elephant from elephant games (f.e. The Elephant Collection)
+
 # Triggers
 
 ### Timed Kill Trigger
