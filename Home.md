@@ -1,7 +1,7 @@
 # General
-All entities which have "flag" options should be able to parse flag with "," to separate flags and "!" to invert flag after it. If that doesn't work, please report me.
+All entities which have "flag" options should be able to parse flag with "," to separate flags and "!" to invert flag after it. If that doesn't work, please report that to me.
 
-All entities which have some "color" options should support alpha, and there should be color picker in loenn. If some entity doesn't support alpha or there is no color picker, please report me.
+All entities which have some "color" options should support alpha, and there should be color picker in loenn. If some entity doesn't support alpha or there is no color picker, please report that to me.
 
 # Sequence
 
