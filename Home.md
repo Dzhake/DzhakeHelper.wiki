@@ -40,7 +40,7 @@ After touching, Sequence Block Controller sets active color to picked one (in se
 Like refill but it doesn't refill dash or stamina, just gives freeze frames (you can change freeze time in freeze refill's settings)
 
 ### Custom Decal
-Like decal. But custom.
+Like decal. But custom.  
 When HD/hi-res, it's always rendered above all other entities (depth only affects other custom hi-res decals).
 
 ### Void Lift
