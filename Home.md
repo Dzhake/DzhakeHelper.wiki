@@ -41,9 +41,7 @@ Like refill but it doesn't refill dash or stamina, just gives freeze frames (you
 
 ### Custom Decal
 Like decal. But custom.
-
-### Custom Hi-Res Decal
-Same as above but hi-res lol
+When HD/hi-res, it's always rendered above all other entities (depth only affects other custom hi-res decals).
 
 ### Void Lift
 Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
