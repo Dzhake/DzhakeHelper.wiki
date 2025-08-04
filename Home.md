@@ -1,29 +1,34 @@
 # General
-All entities which have "flag" options should be able to parse flag with "," to separate flags and "!" to invert flag after it. If that doesn't work, please report that to me.
+All entities which have "flag" options should be able to parse flag with "," to separate flags and "!" to invert flag after it. If that doesn't work, please report that to me. Example of flags field: "mustBe,!mustBeDisabled,alsoThis"
 
 All entities which have some "color" options should support alpha, and there should be color picker in loenn. If some entity doesn't support alpha or there is no color picker, please report that to me.
 
 # Sequence
 
-Each time current sequence color changes it sets flag `DzhakeHelper_Sequence_N` where `N` is current colors starting from 0
-You can set that flag yourself, to set current sequence colors (may not work correctly, please report any issues with this)
+Each time current sequence color changes it sets flag `DzhakeHelper_Sequence_N` where `N` is current color starting from 0.  
+You can set that flag yourself, to set current sequence color (may not work correctly, please report any issues with this).  
+Current sequence color here will refer to "color of currently active sequence blocks".  
+Current sequence color is cycled means that active color will be color after current one (looped). E.g.: 0 > 1 > 2 > 3 > 0 > 1.  
 
 ## Entities
 
 ### Sequence Block Controller (AKA Sequence Block Manager)
-Must be placed in each room with any cossette stuff. Has some options (read tooltips :D)
+Must be placed in each room with any sequence stuff.
 
 ### Sequence Block
 Like cassette block, but which color in now active is changed by Sequence Block Controller.
 
 ### Sequence Refill
-When player dashes after collecting Sequence Refill, Sequence Block Controller cycles active color.
+When player dashes after collecting Sequence Refill, current sequence color is cycled.
 
 ### Sequence Touch Switch
-When all touch switches from same group are activated, Sequence Block Controller cycles active color.
+When all touch switches from same group are activated, current sequence color is cycled.
 
-### Sequence XXXXXX
-Usually means some entity which activates/deactivates with sequence blocks.
+### Sequence Switch Block
+Like Vortex Helper's Color Switch, but for sequence blocks.
+
+### Sequence <anything>
+Usually means some entity which activates/deactivates with sequence blocks. Text above is guaranteed to include all *entities* which change current sequence color.
 
 
 ## Triggers
@@ -32,7 +37,7 @@ Usually means some entity which activates/deactivates with sequence blocks.
 After touching, Sequence Block Controller cycles active color.
 
 ### Set Sequence Block Trigger
-After touching, Sequence Block Controller sets active color to picked one (in settings).
+After touching, Sequence Block Controller sets active color to the chosen one (in entity's options).
 
 # Entities
 
@@ -40,15 +45,15 @@ After touching, Sequence Block Controller sets active color to picked one (in se
 Like refill but it doesn't refill dash or stamina, just gives freeze frames (you can change freeze time in freeze refill's settings)
 
 ### Custom Decal
-Like decal. But custom.  
+Like decal. But custom. Includes options for custom color, rotation, flags, being hi-res, and in theory supports decal registry.
 When HD/hi-res, it's always rendered above all other entities (depth only affects other custom hi-res decals).
 
 ### Void Lift
-Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline)
-When player dashes horizontally, and touches void lift, player loses X speed, and player's Y speed sets to New Speed (option)
+Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline).  
+When player dashes from any of the chosen directions, and touches void lift, madeline loses all her X speed, her Y speed sets to the chosen New Speed.
 
 ### Elephant Walk Trigger
-Makes Madeline walk like elephant from elephant games (f.e. The Elephant Collection)
+Makes Madeline walk like elephant from elephant games by jmtb02 (e.g. The Elephant Collection).
 
 # Triggers
 
@@ -61,20 +66,27 @@ Kills player after some time (customizable) while player is in trigger.
 ## How to use
 
 `local dzhake = require("#Celeste.Mod.DzhakeHelper.Utils").Lua`
+Creates local variable `dzhake`, refering to static C# class `Celeste.Mod.DzhakeHelper.Utils.Lua`. You can find it [here](https://github.com/Dzhake/DzhakeHelper/blob/main/Utils/Lua.cs)
 
 ## What it can do
 
-`GetPrivateMember(object obj, string name)` - Get member of object. Member if cool word for "thing". Like, `Player` has private member "Dashes". You can't get it with `player.Dashes`, but you can with `dzhake.GetPrivateMember(player,"Dashes")`
+### Break the universe
 
-`SetPrivateMember(object obj, string name, object newValue)` - Read above. Kinda same, but sets value instead.
+`GetPrivateMember(object obj, string name)` - Get member of an object. Member is a nerd word for "property of something". Everything you access with a single dot in lua is a member. E.g.: `Player` has private member "Dashes". You can't get it with `player.Dashes`, but you can with `dzhake.GetPrivateMember(player, "Dashes")`.
 
-`CallMethod(object obj, string name, LuaTable args)` - Read above. Method is cool word for "function". Like, you can't call `player.StartDash()` but you can do `dzhake.CallMethod(player,"StartDash")`. Just don't add `args` if method doesn't need them. Args should look like `{"first arg",2}`
+`SetPrivateMember(object obj, string name, object newValue)` - Like `GetPrivateMember()` but sets value instead.
+
+`CallMethod(object obj, string name, LuaTable args)` - Read above. Method is cool word for "function". Like, you can't call `player.StartDash()` but you can do `dzhake.CallMethod(player, "StartDash")`. Don't use `args` if method doesn't need them. Args should look like `{"first arg", 2}.
+
+(seriously just use c#)
+
+### Variables
+
+`StoreVariable(object obj, string name)` - Store variable in `Session`. This means that it'll reset if chapter restarts, but won't reset if player Save&Quits.
+
+`GetStoredVariable(string name)` - Get varibled stored via `StoreVariable()`.
+
+`RemoveStoredVariable(string name)` - Remove variable from stored variables.
 
 
-`StoreVariable(object obj, string name)` - Store variable in `Session`. This means that it'll be resetted if chapter restarts, but will not if player Save&Quits
-
-`GetStoredVariable(string name)` - Store above, and get.
-
-`RemoveStoredVariable(string name)` - Remove variable. To save space ig? Not sure lol.
-
-
+There's also some undocumented stuff, i suggest to not use it. It was created by request for a specific person.
