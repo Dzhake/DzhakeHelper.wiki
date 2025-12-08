@@ -52,8 +52,9 @@ When HD/hi-res, it's always rendered above all other entities (depth only affect
 Inspired by Rogue Legacy 2, suggestion by Summi(tBadeline).  
 When player dashes from any of the chosen directions, and touches void lift, madeline loses all her X speed, her Y speed sets to the chosen New Speed.
 
-### Elephant Walk Trigger
+### Elephant Walk Controller
 Makes Madeline walk like elephant from elephant games by jmtb02 (e.g. The Elephant Collection).
+Showcase video: https://discord.com/channels/403698615446536203/908809001834274887/1285608386578354287 (the values are way too high there, you can set the angle/range and angle change speed in entity's options)
 
 # Triggers
 
