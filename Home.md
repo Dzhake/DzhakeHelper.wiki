@@ -5,7 +5,8 @@ All entities which have some "color" options should support alpha, and there sho
 
 # Sequence
 
-Each time current sequence color changes it sets flag `DzhakeHelper_Sequence_N` where `N` is current color starting from 0.  
+Each time current sequence color (of sequence group 0) changes it sets flag `DzhakeHelper_Sequence_N` where `N` is current color starting from 0.  (kept for backwards compability)  
+Same also applies for all groups, but with a bit different flag: `DzhakeHelper_Sequence_G{Group}_{N}` where `{Group}` is the sequence group and `{N}` is current color in that group.  
 You can set that flag yourself, to set current sequence color (may not work correctly, please report any issues with this).  
 Current sequence color here will refer to "color of currently active sequence blocks".  
 Current sequence color is cycled means that active color will be color after current one (looped). E.g.: 0 > 1 > 2 > 3 > 0 > 1.  
